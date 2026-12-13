@@ -1,5 +1,8 @@
-# fltk-office-lua
+# fltk-office-object-model
 
-LUA integration as a macro language for fltk-writer and later fltk-calc and an object 
-model for fltk-writer/fltk-calc/fltk-presentation that can be reused with several 
-embedded scripting languages.
+An object model on fltk-writer/fltk-turjan++ that also adds embedded macro languages
+to work with documents/fltk-writer/typelior and other derivatives. 
+
+LUA integration as a first macro language for fltk-writer and later fltk-calc.
+Later scheme integration.
+
